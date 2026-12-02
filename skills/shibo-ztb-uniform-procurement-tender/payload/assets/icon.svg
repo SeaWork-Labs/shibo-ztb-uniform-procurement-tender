@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="976">
+      <stop offset="0" stop-color="#16212C"/>
+      <stop offset="1" stop-color="#2F4C61"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#5C7C93"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#8FB0C6"/>
+
+  <!-- ground line -->
+  <rect x="196" y="872" width="632" height="20" rx="10" fill="#F2C14E"/>
+
+  <!-- white uniform shirt (sleeves first, body over them) -->
+  <rect x="278" y="350" width="114" height="350" rx="45" fill="#FFFFFF"/>
+  <rect x="588" y="350" width="114" height="350" rx="45" fill="#FFFFFF"/>
+  <rect x="368" y="296" width="244" height="486" rx="28" fill="#FFFFFF"/>
+  <path d="M430 296 L490 372 L550 296 Z" fill="#2F4C61"/>
+  <path d="M372 300 L490 360 L392 452 Z" fill="#FFFFFF"/>
+  <path d="M608 300 L490 360 L588 452 Z" fill="#FFFFFF"/>
+
+  <!-- gold buttons down the placket -->
+  <circle cx="490" cy="480" r="13" fill="#F2C14E"/>
+  <circle cx="490" cy="570" r="13" fill="#F2C14E"/>
+  <circle cx="490" cy="660" r="13" fill="#F2C14E"/>
+  <!-- golden shoulder board (epaulette) -->
+  <rect x="716" y="428" width="168" height="66" rx="14" fill="#F2C14E"/>
+  <rect x="742" y="448" width="116" height="26" rx="10" fill="#2F4C61"/>
+</svg>
